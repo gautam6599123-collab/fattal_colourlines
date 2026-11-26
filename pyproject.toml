@@ -1,0 +1,13 @@
+[project]
+name = "fattal-colourlines"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numba>=0.68.1",
+    "numpy>=2.4.6",
+    "opencv-python>=5.1.0.95",
+    "pyamg>=5.4.1",
+    "scipy>=1.17.1",
+]
