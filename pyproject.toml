@@ -10,4 +10,5 @@ dependencies = [
     "opencv-python>=5.1.0.95",
     "pyamg>=5.4.1",
     "scipy>=1.17.1",
+    "torch>=2.15.0",
 ]
